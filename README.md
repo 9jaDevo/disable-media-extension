@@ -13,6 +13,12 @@ A small Manifest V3 browser extension for hiding distracting images and GIFs and
 
 **This is a visibility and playback control, not a network blocker.** Hidden resources may still download. Bandwidth savings are not guaranteed. Disabling video blocking does not automatically resume playback.
 
+## Download v1.1.0
+
+[Download the installable extension ZIP](https://github.com/9jaDevo/disable-media-extension/releases/download/v1.1.0/disable-media-extension-v1.1.0.zip) · [Release notes and verification limits](https://github.com/9jaDevo/disable-media-extension/releases/tag/v1.1.0)
+
+Extract the ZIP before using Load unpacked. This is a source-loaded extension, not a signed store package.
+
 ## Install from source
 
 1. Download [the main branch ZIP](https://github.com/9jaDevo/disable-media-extension/archive/refs/heads/main.zip) and extract it, or run:
