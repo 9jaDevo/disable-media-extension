@@ -1,0 +1,24 @@
+name: Extension CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check JavaScript syntax
+        run: |
+          node --check background.js
+          node --check content.js
+          node --check popup.js
+          node --check tests/regression.cjs
+      - name: Run regression checks
+        run: node tests/regression.cjs
+      - name: Validate manifest and packaged files
+        run: node tests/manifest.cjs

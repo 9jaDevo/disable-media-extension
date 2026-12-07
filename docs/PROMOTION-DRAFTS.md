@@ -6,6 +6,10 @@ Do not publish until the maintenance PR is merged and a manual installation chec
 
 I’m maintaining Disable Media, a small browser extension for calmer pages: hide distracting images/GIFs and pause videos using a popup, context menu, or your own keyboard shortcuts. The maintenance update simplifies permissions, fixes conflicting controls, and documents what it actually does. It hides media; it does not promise to prevent downloads. I’d welcome feedback from Chromium extension developers and people who prefer less visual distraction. Source: https://github.com/9jaDevo/disable-media-extension — if you find it useful, consider giving it a star.
 
+#BrowserExtensions #JavaScript #OpenSource #DigitalWellbeing
+
+Visual: attach [the actual popup screenshot](popup.png); alt text: Disable Media popup with four labelled media controls.
+
 ## Reddit
 
 Title: I maintain a small Chromium extension to hide distracting media — looking for practical feedback
