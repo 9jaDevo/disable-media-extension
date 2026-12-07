@@ -49,6 +49,6 @@ Run JavaScript syntax checks with `node --check content.js`, `node --check backg
 
 ## License
 
-The previous README declared MIT but the repository did not include its license text. A license grant has not been invented in this maintenance change; the owner needs to resolve the missing LICENSE file before redistribution can be described as MIT licensed.
+[MIT](LICENSE). Copyright (c) 2026 Michael Akinwumi. Ownership of the code and icons and MIT licensing intent were explicitly confirmed by the owner on 2026-12-07.
 
 If this project makes browsing more comfortable, a [star on GitHub](https://github.com/9jaDevo/disable-media-extension) helps others discover it.
