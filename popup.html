@@ -9,25 +9,25 @@
 </head>
 
 <body>
-    <h3>Disable Media</h3>
+    <h1>Disable Media</h1><p>Preferences apply across supported web pages.</p>
 
     <div>
-        <input type="checkbox" id="disableVideos" /> Disable Videos
+        <label><input type="checkbox" id="disableVideos" /> Disable Videos</label>
     </div>
 
     <div>
-        <input type="checkbox" id="disableImages" /> Disable Images
+        <label><input type="checkbox" id="disableImages" /> Disable Images</label>
     </div>
 
     <div>
-        <input type="checkbox" id="disableGIFs" /> Disable GIFs
+        <label><input type="checkbox" id="disableGIFs" /> Disable GIFs</label>
     </div>
 
     <div>
-        <input type="checkbox" id="disableAllMedia" /> Disable All Media
+        <label><input type="checkbox" id="disableAllMedia" /> Disable All Media</label>
     </div>
 
-    <script src="popup.js"></script>
+    <p id="status" role="status" aria-live="polite"></p><script src="popup.js"></script>
 </body>
 
 </html>
